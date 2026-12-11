@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Terima Kasih &amp; Perpisahan · UKM FORMAPI UB</title>
+  <meta name="description" content="Ucapan terima kasih dan salam perpisahan untuk keluarga besar UKM FORMAPI UB.">
+  <meta name="theme-color" content="#8EC5FC">
+
+  <!-- Pratinjau WhatsApp: setelah deploy, ganti GANTI-DOMAIN dengan domain Vercel-mu -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Terima Kasih untuk Setiap Cerita &amp; Kebersamaan">
+  <meta property="og:description" content="Salam terima kasih dan perpisahan untuk keluarga besar UKM FORMAPI UB.">
+  <meta property="og:url" content="https://GANTI-DOMAIN.vercel.app/">
+  <meta property="og:image" content="https://GANTI-DOMAIN.vercel.app/assets/images/hero-main.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><div class="clouds" id="clouds"></div></div>
+
+  <header class="topbar">
+    <span class="brand">UKM FORMAPI UB</span>
+    <span class="label">Terima Kasih &amp; Perpisahan</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Terima Kasih untuk Setiap Cerita &amp; Kebersamaan</h1>
+      <p>Waktu berjalan begitu cepat di antara padatnya kuliah dan agenda organisasi. Halaman kecil ini dibuat untuk mengenang tawa, kerja keras, dan kekeluargaan yang pernah kita bangun bersama di FORMAPI UB.</p>
+      <figure class="hero-photo">
+        <img src="assets/images/hero-main.webp" width="1200" height="675" fetchpriority="high" alt="Foto bersama keluarga besar UKM FORMAPI UB">
+      </figure>
+    </section>
+
+    <section class="moments" aria-label="Empat momen kebersamaan">
+      <article class="moment reveal">
+        <figure class="frame">
+          <img src="assets/images/momen-1.webp" width="900" height="506" loading="lazy" decoding="async" alt="Foto momen 1: Awal Langkah &amp; Ruang Bertumbuh">
+        </figure>
+        <div class="moment-text">
+          <p class="keyword">rumah pertama</p>
+          <h2>Awal Langkah &amp; Ruang Bertumbuh</h2>
+          <p class="story">Terima kasih sudah menjadi rumah pertama yang menyambut dengan hangat di kampus. Di sini kita tidak cuma belajar berorganisasi, tapi juga belajar saling mendengarkan dan tumbuh bareng dari nol.</p>
+        </div>
+      </article>
+      <article class="moment reveal">
+        <figure class="frame">
+          <img src="assets/images/momen-2.webp" width="900" height="506" loading="lazy" decoding="async" alt="Foto momen 2: Lelah yang Terbayar di Setiap Proker">
+        </figure>
+        <div class="moment-text">
+          <p class="keyword">di balik layar</p>
+          <h2>Lelah yang Terbayar di Setiap Proker</h2>
+          <p class="story">Dari rapat evaluasi sampai hari-H kegiatan yang menguras tenaga, semuanya terasa jauh lebih ringan karena dikerjakan bareng-bareng. Terima kasih sudah saling menopang di balik layar.</p>
+        </div>
+      </article>
+      <article class="moment reveal">
+        <figure class="frame">
+          <img src="assets/images/momen-3.webp" width="900" height="506" loading="lazy" decoding="async" alt="Foto momen 3: Tawa di Luar Agenda Formal">
+        </figure>
+        <div class="moment-text">
+          <p class="keyword">recehan tawa</p>
+          <h2>Tawa di Luar Agenda Formal</h2>
+          <p class="story">Hal yang paling dirindukan nanti bukan sekadar suksesnya acara, tapi obrolan santai setelah rapat selesai, makan bareng, dan recehan tawa yang selalu bikin suasana cair lagi.</p>
+        </div>
+      </article>
+      <article class="moment reveal">
+        <figure class="frame">
+          <img src="assets/images/momen-4.webp" width="900" height="506" loading="lazy" decoding="async" alt="Foto momen 4: Sampai Jumpa di Babak Berikutnya">
+        </figure>
+        <div class="moment-text">
+          <p class="keyword">sampai jumpa</p>
+          <h2>Sampai Jumpa di Babak Berikutnya</h2>
+          <p class="story">Perpisahan periode ini bukan akhir dari silaturahmi kita. Terima kasih sudah menjadi bagian berharga dalam perjalanan kuliah ini. Sukses untuk langkah kita masing-masing ke depan, keluarga FORMAPI UB!</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="closing reveal">
+    <blockquote>Sekali lagi, terima kasih untuk setiap waktu, tenaga, dan cerita baiknya. Sampai bertemu lagi di kesempatan dan kesuksesan berikutnya.</blockquote>
+    <p class="greeting">Salam hangat,</p>
+    <!-- Ganti nama pengirim di bawah ini -->
+    <p class="signature">Pengurus FORMAPI UB</p>
+    <div class="actions">
+      <button type="button" id="copyBtn" class="btn primary">Salin Link Halaman</button>
+      <button type="button" id="topBtn" class="btn">Kembali ke Atas</button>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <button type="button" class="music" id="musicBtn" aria-pressed="false">
+    <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span id="musicLabel">Putar Musik</span>
+  </button>
+  <audio id="audio" src="assets/audio/backsound.mp3" loop preload="metadata"></audio>
+</body>
+</html>
